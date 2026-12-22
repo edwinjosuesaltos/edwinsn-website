@@ -1,0 +1,22 @@
+# Private operational data
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.sql
+*.sql.gz
+*.zip
+*.tar
+*.tar.gz
+*.gpg
+*.log
+backups/
+secrets/
+recovery-codes/
+*.json
+*.docx
+*.pdf
+.DS_Store
+Thumbs.db
